@@ -1,0 +1,30 @@
+{
+  "name": "sap-procurement-approval-cockpit-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SAP CAP backend for the procurement approval cockpit.",
+  "scripts": {
+    "dev": "cds watch",
+    "start": "cds-serve",
+    "seed": "cds deploy --to sqlite:db.sqlite",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@cap-js/sqlite": "^1.9.0",
+    "@sap/cds": "^8.8.3",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@sap/cds-dk": "^8.8.2"
+  },
+  "cds": {
+    "requires": {
+      "db": {
+        "kind": "sqlite",
+        "credentials": {
+          "database": "db.sqlite"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,70 @@
+ID,request_ID,actorName,actorRole,action,previousStatus,newStatus,comment,createdAt
+90000001-0000-0000-0000-000000000001,11111111-1111-1111-1111-111111111111,Elena Fischer,Requester,Created draft,,Draft,Initial draft created.,2026-01-08T09:00:00Z
+90000001-0000-0000-0000-000000000002,11111111-1111-1111-1111-111111111111,Elena Fischer,Requester,Submitted request,Draft,Submitted,Request submitted for approval.,2026-01-08T10:15:00Z
+90000001-0000-0000-0000-000000000003,11111111-1111-1111-1111-111111111111,Marcus Brandt,Approver,Approved request,Submitted,Approved,License demand aligned with plan.,2026-01-09T14:20:00Z
+90000001-0000-0000-0000-000000000004,11111111-1111-1111-1111-111111111111,Nina Kovacs,Finance,Completed request,Approved,Completed,PO released for vendor processing.,2026-01-10T11:15:00Z
+90000002-0000-0000-0000-000000000001,22222222-2222-2222-2222-222222222222,Daniel Weber,Requester,Created draft,,Draft,Initial draft created.,2026-01-11T08:40:00Z
+90000002-0000-0000-0000-000000000002,22222222-2222-2222-2222-222222222222,Daniel Weber,Requester,Submitted request,Draft,Submitted,Urgent line availability dependency.,2026-01-11T09:10:00Z
+90000002-0000-0000-0000-000000000003,22222222-2222-2222-2222-222222222222,Marcus Brandt,Approver,Sent to finance,Submitted,Sent to Finance,High-value equipment purchase routed to finance.,2026-01-13T13:30:00Z
+90000002-0000-0000-0000-000000000004,22222222-2222-2222-2222-222222222222,Nina Kovacs,Finance,Completed request,Sent to Finance,Completed,Finance cleared capital expenditure.,2026-01-16T13:10:00Z
+90000003-0000-0000-0000-000000000001,33333333-3333-3333-3333-333333333333,Priya Nair,Requester,Created draft,,Draft,Initial draft created.,2026-01-19T10:10:00Z
+90000003-0000-0000-0000-000000000002,33333333-3333-3333-3333-333333333333,Priya Nair,Requester,Submitted request,Draft,Submitted,Training seats requested for onboarding plan.,2026-01-19T10:45:00Z
+90000003-0000-0000-0000-000000000003,33333333-3333-3333-3333-333333333333,Marcus Brandt,Approver,Approved request,Submitted,Approved,Approved within training budget.,2026-01-24T15:45:00Z
+90000004-0000-0000-0000-000000000001,44444444-4444-4444-4444-444444444444,Sofia Novak,Requester,Created draft,,Draft,Initial draft created.,2026-02-02T07:55:00Z
+90000004-0000-0000-0000-000000000002,44444444-4444-4444-4444-444444444444,Sofia Novak,Requester,Submitted request,Draft,Submitted,Needed short-term recruiting backup.,2026-02-02T08:30:00Z
+90000004-0000-0000-0000-000000000003,44444444-4444-4444-4444-444444444444,Marcus Brandt,Approver,Rejected request,Submitted,Rejected,Budget freeze for non-essential hiring support.,2026-02-06T09:20:00Z
+90000005-0000-0000-0000-000000000001,55555555-5555-5555-5555-555555555555,Jamal Carter,Requester,Created draft,,Draft,Initial draft created.,2026-02-08T12:30:00Z
+90000005-0000-0000-0000-000000000002,55555555-5555-5555-5555-555555555555,Jamal Carter,Requester,Submitted request,Draft,Submitted,Expedite route needed ahead of outage window.,2026-02-08T13:00:00Z
+90000005-0000-0000-0000-000000000003,55555555-5555-5555-5555-555555555555,Marcus Brandt,Approver,Sent to finance,Submitted,Sent to Finance,Threshold reached exactly and routed for finance sign-off.,2026-02-14T16:05:00Z
+90000006-0000-0000-0000-000000000001,66666666-6666-6666-6666-666666666666,Marta Horvath,Requester,Created draft,,Draft,Initial draft created.,2026-02-12T11:25:00Z
+90000006-0000-0000-0000-000000000002,66666666-6666-6666-6666-666666666666,Marta Horvath,Requester,Submitted request,Draft,Submitted,Seats required before new hire intake.,2026-02-12T12:00:00Z
+90000006-0000-0000-0000-000000000003,66666666-6666-6666-6666-666666666666,Marcus Brandt,Approver,Approved request,Submitted,Approved,Within approved sales tooling envelope.,2026-02-13T14:40:00Z
+90000007-0000-0000-0000-000000000001,77777777-7777-7777-7777-777777777777,Lucas Meyer,Requester,Created draft,,Draft,Initial draft created.,2026-02-17T09:15:00Z
+90000007-0000-0000-0000-000000000002,77777777-7777-7777-7777-777777777777,Lucas Meyer,Requester,Submitted request,Draft,Submitted,Required for lab re-certification timeline.,2026-02-17T09:45:00Z
+90000007-0000-0000-0000-000000000003,77777777-7777-7777-7777-777777777777,Marcus Brandt,Approver,Approved request,Submitted,Approved,Approved due to compliance dependency.,2026-02-18T16:10:00Z
+90000007-0000-0000-0000-000000000004,77777777-7777-7777-7777-777777777777,Nina Kovacs,Finance,Completed request,Approved,Completed,Invoice matched and closed.,2026-02-20T11:50:00Z
+90000008-0000-0000-0000-000000000001,88888888-8888-8888-8888-888888888888,Elena Fischer,Requester,Created draft,,Draft,Initial draft created.,2026-02-25T13:45:00Z
+90000008-0000-0000-0000-000000000002,88888888-8888-8888-8888-888888888888,Elena Fischer,Requester,Submitted request,Draft,Submitted,Security audit deadline requires early refresh.,2026-02-25T14:05:00Z
+90000008-0000-0000-0000-000000000003,88888888-8888-8888-8888-888888888888,Marcus Brandt,Approver,Sent to finance,Submitted,Sent to Finance,Capital network hardware purchase routed onward.,2026-02-27T10:40:00Z
+90000008-0000-0000-0000-000000000004,88888888-8888-8888-8888-888888888888,Nina Kovacs,Finance,Completed request,Sent to Finance,Completed,Budget confirmed from security reserve.,2026-03-01T09:10:00Z
+90000009-0000-0000-0000-000000000001,99999999-9999-9999-9999-999999999999,Noemi Takacs,Requester,Created draft,,Draft,Initial draft created.,2026-03-03T08:20:00Z
+90000009-0000-0000-0000-000000000002,99999999-9999-9999-9999-999999999999,Noemi Takacs,Requester,Submitted request,Draft,Submitted,Seasonal creative contractor onboarding.,2026-03-03T08:50:00Z
+90000009-0000-0000-0000-000000000003,99999999-9999-9999-9999-999999999999,Marcus Brandt,Approver,Approved request,Submitted,Approved,Low-cost software uplift approved.,2026-03-05T10:05:00Z
+90000010-0000-0000-0000-000000000001,aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa,Daniel Weber,Requester,Created draft,,Draft,Initial draft created.,2026-03-06T14:35:00Z
+90000010-0000-0000-0000-000000000002,aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa,Daniel Weber,Requester,Submitted request,Draft,Submitted,Spare stock replenishment ahead of Q2 surge.,2026-03-06T15:10:00Z
+90000010-0000-0000-0000-000000000003,aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa,Marcus Brandt,Approver,Sent to finance,Submitted,Sent to Finance,High-value manufacturing request routed onward.,2026-03-07T09:25:00Z
+90000010-0000-0000-0000-000000000004,aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa,Nina Kovacs,Finance,Completed request,Sent to Finance,Completed,Finance approved from maintenance reserve.,2026-03-07T16:20:00Z
+90000011-0000-0000-0000-000000000001,bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb,Sofia Novak,Requester,Created draft,,Draft,Initial draft created.,2026-03-11T09:50:00Z
+90000011-0000-0000-0000-000000000002,bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb,Sofia Novak,Requester,Submitted request,Draft,Submitted,Hybrid onboarding workspace refresh.,2026-03-11T10:15:00Z
+90000011-0000-0000-0000-000000000003,bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb,Marcus Brandt,Approver,Sent to finance,Submitted,Sent to Finance,Furniture refresh exceeds approval threshold.,2026-03-12T09:10:00Z
+90000011-0000-0000-0000-000000000004,bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb,Nina Kovacs,Finance,Completed request,Sent to Finance,Completed,Approved from workplace improvement budget.,2026-03-12T12:00:00Z
+90000012-0000-0000-0000-000000000001,cccccccc-cccc-cccc-cccc-cccccccccccc,Jamal Carter,Requester,Created draft,,Draft,Initial draft created.,2026-03-15T10:05:00Z
+90000012-0000-0000-0000-000000000002,cccccccc-cccc-cccc-cccc-cccccccccccc,Jamal Carter,Requester,Submitted request,Draft,Submitted,Annual maintenance renewal.,2026-03-15T10:30:00Z
+90000012-0000-0000-0000-000000000003,cccccccc-cccc-cccc-cccc-cccccccccccc,Marcus Brandt,Approver,Approved request,Submitted,Approved,Service contract approved within OPEX plan.,2026-03-20T08:35:00Z
+90000013-0000-0000-0000-000000000001,dddddddd-dddd-dddd-dddd-dddddddddddd,Priya Nair,Requester,Created draft,,Draft,Initial draft created.,2026-03-21T11:15:00Z
+90000013-0000-0000-0000-000000000002,dddddddd-dddd-dddd-dddd-dddddddddddd,Priya Nair,Requester,Submitted request,Draft,Submitted,Workshop requested before board review.,2026-03-21T12:00:00Z
+90000013-0000-0000-0000-000000000003,dddddddd-dddd-dddd-dddd-dddddddddddd,Nina Kovacs,Finance,Rejected request,Submitted,Rejected,Deferred until Q3 after budget review.,2026-04-04T09:00:00Z
+90000014-0000-0000-0000-000000000001,eeeeeeee-eeee-eeee-eeee-eeeeeeeeeeee,Marta Horvath,Requester,Created draft,,Draft,Initial draft created.,2026-03-24T08:05:00Z
+90000014-0000-0000-0000-000000000002,eeeeeeee-eeee-eeee-eeee-eeeeeeeeeeee,Marta Horvath,Requester,Submitted request,Draft,Submitted,Roadshow hardware replacement required.,2026-03-24T08:45:00Z
+90000014-0000-0000-0000-000000000003,eeeeeeee-eeee-eeee-eeee-eeeeeeeeeeee,Marcus Brandt,Approver,Sent to finance,Submitted,Sent to Finance,Capital device refresh routed to finance.,2026-04-09T15:15:00Z
+90000015-0000-0000-0000-000000000001,ffffffff-ffff-ffff-ffff-ffffffffffff,Lucas Meyer,Requester,Created draft,,Draft,Initial draft created.,2026-03-27T16:20:00Z
+90000015-0000-0000-0000-000000000002,ffffffff-ffff-ffff-ffff-ffffffffffff,Lucas Meyer,Requester,Submitted request,Draft,Submitted,Additional electronics validation capacity needed.,2026-03-27T16:50:00Z
+90000015-0000-0000-0000-000000000003,ffffffff-ffff-ffff-ffff-ffffffffffff,Marcus Brandt,Approver,Review started,Submitted,Pending Approval,Awaiting final approver confirmation.,2026-04-10T10:45:00Z
+90000016-0000-0000-0000-000000000001,12121212-3434-5656-7878-909090909090,Elena Fischer,Requester,Created draft,,Draft,Initial draft created.,2026-04-01T07:45:00Z
+90000016-0000-0000-0000-000000000002,12121212-3434-5656-7878-909090909090,Elena Fischer,Requester,Submitted request,Draft,Submitted,Incident management rollout dependency.,2026-04-01T08:10:00Z
+90000016-0000-0000-0000-000000000003,12121212-3434-5656-7878-909090909090,Marcus Brandt,Approver,Approved request,Submitted,Approved,Approved within software budget.,2026-04-11T14:05:00Z
+90000017-0000-0000-0000-000000000001,13131313-3535-5757-7979-919191919191,Noemi Takacs,Requester,Created draft,,Draft,Initial draft created.,2026-04-02T09:30:00Z
+90000017-0000-0000-0000-000000000002,13131313-3535-5757-7979-919191919191,Noemi Takacs,Requester,Submitted request,Draft,Submitted,Launch campaign acceleration request.,2026-04-02T10:05:00Z
+90000017-0000-0000-0000-000000000003,13131313-3535-5757-7979-919191919191,Marcus Brandt,Approver,Sent to finance,Submitted,Sent to Finance,Marketing spend exceeds approver-only threshold.,2026-04-13T12:45:00Z
+90000018-0000-0000-0000-000000000001,14141414-3636-5858-8080-929292929292,Sofia Novak,Requester,Created draft,,Draft,Initial draft created.,2026-04-05T10:00:00Z
+90000018-0000-0000-0000-000000000002,14141414-3636-5858-8080-929292929292,Sofia Novak,Requester,Submitted request,Draft,Submitted,Requested for next manager cohort.,2026-04-14T09:30:00Z
+90000019-0000-0000-0000-000000000001,15151515-3737-5959-8181-939393939393,Daniel Weber,Requester,Created draft,,Draft,Initial draft created.,2026-04-06T11:10:00Z
+90000019-0000-0000-0000-000000000002,15151515-3737-5959-8181-939393939393,Daniel Weber,Requester,Submitted request,Draft,Submitted,Preventive shutdown spare requirement.,2026-04-06T11:45:00Z
+90000019-0000-0000-0000-000000000003,15151515-3737-5959-8181-939393939393,Marcus Brandt,Approver,Review started,Submitted,Pending Approval,Awaiting attached supplier quote confirmation.,2026-04-15T08:20:00Z
+90000020-0000-0000-0000-000000000001,16161616-3838-6060-8282-949494949494,Jamal Carter,Requester,Created draft,,Draft,Initial draft created.,2026-04-07T15:40:00Z
+90000020-0000-0000-0000-000000000002,16161616-3838-6060-8282-949494949494,Jamal Carter,Requester,Submitted request,Draft,Submitted,Needed before planned electrical diagnostics.,2026-04-07T16:05:00Z
+90000020-0000-0000-0000-000000000003,16161616-3838-6060-8282-949494949494,Marcus Brandt,Approver,Review started,Submitted,Pending Approval,Priority review due to expired rental window.,2026-04-15T10:10:00Z
+90000021-0000-0000-0000-000000000001,17171717-3939-6161-8383-959595959595,Priya Nair,Requester,Created draft,,Draft,Initial draft created.,2026-04-08T08:25:00Z
+90000021-0000-0000-0000-000000000002,17171717-3939-6161-8383-959595959595,Priya Nair,Requester,Submitted request,Draft,Submitted,Required before audit planning workshop.,2026-04-08T09:00:00Z
+90000021-0000-0000-0000-000000000003,17171717-3939-6161-8383-959595959595,Marcus Brandt,Approver,Approved request,Submitted,Approved,Approved due to audit timeline.,2026-04-15T11:40:00Z
+90000022-0000-0000-0000-000000000001,18181818-4040-6262-8484-969696969696,Marta Horvath,Requester,Created draft,,Draft,Initial draft created.,2026-04-09T13:05:00Z

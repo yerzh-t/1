@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" rx="28" fill="#EEF3F8"/>
+  <rect x="36" y="36" width="260" height="648" rx="24" fill="#122E4A"/>
+  <rect x="328" y="36" width="916" height="92" rx="24" fill="#FFFFFF" stroke="#D4DFEA"/>
+  <rect x="328" y="156" width="916" height="144" rx="24" fill="#FFFFFF" stroke="#D4DFEA"/>
+  <rect x="328" y="328" width="448" height="320" rx="24" fill="#FFFFFF" stroke="#D4DFEA"/>
+  <rect x="796" y="328" width="448" height="320" rx="24" fill="#FFFFFF" stroke="#D4DFEA"/>
+  <text x="86" y="104" fill="#FFFFFF" font-size="34" font-family="Segoe UI, Arial, sans-serif" font-weight="700">
+    SAP Approval Cockpit
+  </text>
+  <text x="364" y="92" fill="#152033" font-size="30" font-family="Segoe UI, Arial, sans-serif" font-weight="700">
+    Dashboard Screenshot Placeholder
+  </text>
+  <text x="364" y="230" fill="#58708F" font-size="24" font-family="Segoe UI, Arial, sans-serif">
+    Replace this SVG with an actual dashboard screenshot after running the app.
+  </text>
+</svg>
